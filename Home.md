@@ -1,0 +1,1 @@
+Ovdje se nalaze sve slike, sheme, plakati i multimedija iz knjige:** Operativni sustavi i računalne mreže - Linux u primjeni**, koja je u potpunosti dostupna na: [poveznici](https://github.com/hhorvat/Knjige) 
